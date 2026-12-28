@@ -13,4 +13,4 @@ test = false
 bench = false
 
 [dependencies]
-anomalous-native-runtime = { path = "../../crates/anomalous-native-runtime" }
+anomalous-native-runtime = { path = "../../crates/native-runtime" }
